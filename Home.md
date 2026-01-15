@@ -141,7 +141,7 @@ betterdate -12 -ns
 | `-ms` | Show microseconds (milliseconds + microseconds) | `betterdate -ms` |
 | `-ns` | Show nanoseconds (milliseconds + microseconds + nanoseconds) | `betterdate -ns` |
 | `-tz <timezone>` | Display time in specified timezone | `betterdate -tz UTC` |
-| `-sw <seconds>` | Starts a stopwatch for specified number of seconds |
+| `-sw <seconds>` | Starts a stopwatch for specified number of seconds | `betterdate -sw 8` |
 
 ### Precision Levels
 
